@@ -79,7 +79,7 @@ These 4 principles MUST pass for any clip to be export-ready. If any one is miss
 These 14 principles apply depending on the style and arc chosen. Each has a Pass/Miss/N/A score.
 
 ### 5. HOOK TYPE
-Use the correct hook type from `/vault/hooks.md` (Curiosity, Contrast, Revelation, Stakes, Reaction). Match the content to the hook that will resonate.
+Use the correct hook type from `vault/vault-hooks.md` (Curiosity, Contrast, Revelation, Stakes, Reaction). Match the content to the hook that will resonate.
 
 **PASS:** Hook type aligns with content (e.g., Contrast hook used when contrasting traditional vs. Lovable)
 **MISS:** Hook type doesn't match or feels forced

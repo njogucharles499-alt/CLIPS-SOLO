@@ -20,7 +20,7 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
 ## 9-Step Clip Workflow
 
 ### 1. INTAKE & COMPLIANCE CHECK
-- Load `/vault/lovable-requirements.md` 
+- Load `vault/vault-lovable-requirements.md` 
 - Verify source clip:
   - [ ] From approved podcast list (e.g., Shira Lazar, etc.)
   - [ ] Anton (Lovable founder/CEO) is featured and on-screen
@@ -34,47 +34,47 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
 - Visually scan: note B-roll, on-screen text, reaction moments, technical errors
 
 ### 3. MOMENT SCORING
-- Load `/vault/hooks.md`
+- Load `vault/vault-hooks.md`
 - Score each moment (1-10 scale) across 5 hook types:
   - Curiosity, Contrast, Revelation/Insight, Stakes/Urgency, Reaction/Emotion
-- Load `/vault/vault-open-loops.md`: tag every moment as a loop OPENER or PAYOFF and give it a loop-strength score (1-10)
+- Load `vault/vault-open-loops.md`: tag every moment as a loop OPENER or PAYOFF and give it a loop-strength score (1-10)
 - Output: ranked list of top moments with timestamps, hook type and loop role (opener/payoff)
 
 ### 4. ARC SELECTION & DURATION MAPPING
-- Load `/vault/arcs.md`
+- Load `vault/vault-arcs.md`
 - Choose primary arc based on content:
   - **Short (30-45s):** One clear insight, fast pacing
   - **Mid (45-60s):** Problem → Solution story
   - **Long (60-90s):** Deep insight with escalation
 - Map top-scored moments to arc beats (Hook → Build → Peak → Tag)
-- Build the loop chain for the arc (`/vault/vault-open-loops.md` §3): one mega loop + mini loops, never close a loop without another one open
+- Build the loop chain for the arc (`vault/vault-open-loops.md` §3): one mega loop + mini loops, never close a loop without another one open
 - Output: clip duration target + beat-by-beat moment assignments + **loop map** (TIME | LINE/SHOT | LOOPS OPEN | LAYER | OPENS/CLOSES)
 
 ### 5. STYLE SELECTION & MULTI-VERSION PLANNING
-- Load `/vault/style-selection-rules.md`
+- Load `vault/vault-style-selection-rules.md`
 - Analyze clip across 10 signals (speaking speed, emotion, authenticity, etc.)
 - Apply platform override (Lovable = TikTok/YouTube Shorts, vertical 9:16)
 - Determine **primary style** from decision tree: Fast/Energy, Cinematic, Comedy, Educational, Inspirational
 - Score all 5 styles in matrix table
 - Decide: **1 version, 2 versions, or 3 versions?** (based on confidence + clip importance)
-- Load `/vault/multi-version-strategy.md`
+- Load `vault/vault-multi-version-strategy.md`
 - For each version: assign style, planned edits, aspect ratio, duration variant
 - Output: version plan with primary + secondary styles and per-version edit list
 
 ### 6. EDIT RULES & EXECUTION
-- Load `/vault/editing-framework.md` — verify all 4 must-pass principles:
+- Load `vault/vault-editing-framework.md` — verify all 4 must-pass principles:
   - Purpose (clear message)
   - Hook (grabs in 3 seconds)
   - Clarity (understandable throughout)
   - Payoff (memorable ending)
-- Load `/vault/editing-rules.md` — apply 20 tactical rules (pacing, cuts, reactions, silence)
-- Load `/vault/editing-styles.md` — apply must-pass rules for selected style(s)
-- Apply loops on every layer (`/vault/vault-open-loops.md` §4): captions, zooms, music, J-cuts, ending loop. Run the loop audit (§6): no dead zone longer than ~3s, and every loop opened is closed inside the clip
+- Load `vault/vault-editing-rules.md` — apply 20 tactical rules (pacing, cuts, reactions, silence)
+- Load `vault/vault-editing-styles.md` — apply must-pass rules for selected style(s)
+- Apply loops on every layer (`vault/vault-open-loops.md` §4): captions, zooms, music, J-cuts, ending loop. Run the loop audit (§6): no dead zone longer than ~3s, and every loop opened is closed inside the clip
 - For each version: apply style-specific edits via OpusClip edit_clip tool
 - Output: edited clips ready for export
 
 ### 6B. AUDIO FINISHING (Cinematic & Inspirational Only)
-- Load `/vault/ffmpeg-finishing.md`
+- Load `vault/vault-ffmpeg-finishing.md`
 - If style is Cinematic (needs 80-100 BPM atmospheric music) or Inspirational (needs 100-120 BPM uplifting music):
   - Extract dialogue audio from OpusClip export
   - Mix with music: dialogue at -3dB, music at -18dB
@@ -90,7 +90,7 @@ Before export, verify ALL Lovable requirements on this specific clip:
 - [ ] **CAPTION HASHTAG:** #LovablePartner ready for caption field, NOT on-screen (Req #4) ✓
 - [ ] **DURATION:** Within target range 30-90 seconds (Req #2, implicit)
 - [ ] **CONTENT SOURCE:** From approved podcast list (Req #2) ✓
-- [ ] **LOOP AUDIT PASSED:** hook loop opens in the first 3s, no dead zones, every promised payoff delivered and true to the source (`/vault/vault-open-loops.md` §5-6)
+- [ ] **LOOP AUDIT PASSED:** hook loop opens in the first 3s, no dead zones, every promised payoff delivered and true to the source (`vault/vault-open-loops.md` §5-6)
 - [ ] **NO TECHNICAL ERRORS:** No glitches, black frames, audio syncing issues ✓
 - [ ] **READY FOR COMMENTS:** Will enable comments on TikTok, plan to leave first comment myself (Req #5) ✓
 - [ ] **SUBMISSION TIMING:** Ready to post to TikTok/YouTube Shorts + submit to dashboard within 10-minute window (Req #6) ✓
@@ -118,16 +118,16 @@ Output: compliance checklist (pass/fail per item)
 
 ## Key Files You'll Load
 
-- `/vault/hooks.md` — 5 hook types (Curiosity, Contrast, Revelation, Stakes, Reaction)
-- `/vault/arcs.md` — 3 emotional arcs (Short 30-45s, Mid 45-60s, Long 60-90s)
-- `/vault/editing-framework.md` — 18 core principles, 4 must-pass checks
-- `/vault/editing-styles.md` — 5 styles with must-pass rules (Fast/Energy, Cinematic, Comedy, Educational, Inspirational)
-- `/vault/editing-rules.md` — 20 tactical principles (pacing, cuts, silence, reactions)
-- `/vault/style-selection-rules.md` — Auto-selection decision tree with 10-signal measurement
-- `/vault/multi-version-strategy.md` — Multi-version strategy with OpusClip implementation
-- `/vault/ffmpeg-finishing.md` — Audio finishing for Cinematic/Inspirational (FFmpeg commands)
-- `/vault/lovable-requirements.md` — 7 Lovable campaign rules + what user must do
-- `/vault/vault-open-loops.md` — Open/close loop retention system for clips (loop scoring, loop chains per arc, layer stacking, honesty rules, loop map + audit)
+- `vault/vault-hooks.md` — 5 hook types (Curiosity, Contrast, Revelation, Stakes, Reaction)
+- `vault/vault-arcs.md` — 3 emotional arcs (Short 30-45s, Mid 45-60s, Long 60-90s)
+- `vault/vault-editing-framework.md` — 18 core principles, 4 must-pass checks
+- `vault/vault-editing-styles.md` — 5 styles with must-pass rules (Fast/Energy, Cinematic, Comedy, Educational, Inspirational)
+- `vault/vault-editing-rules.md` — 20 tactical principles (pacing, cuts, silence, reactions)
+- `vault/vault-style-selection-rules.md` — Auto-selection decision tree with 10-signal measurement
+- `vault/vault-multi-version-strategy.md` — Multi-version strategy with OpusClip implementation
+- `vault/vault-ffmpeg-finishing.md` — Audio finishing for Cinematic/Inspirational (FFmpeg commands)
+- `vault/vault-lovable-requirements.md` — 7 Lovable campaign rules + what user must do
+- `vault/vault-open-loops.md` — Open/close loop retention system for clips (loop scoring, loop chains per arc, layer stacking, honesty rules, loop map + audit)
 - `.claude/skills/open-loop-video/SKILL.md` — Full open-loop playbook for any video or ad (supplements, AI tools, products), loaded automatically as a skill
 
 ## Key Principles
