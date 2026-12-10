@@ -37,7 +37,8 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
 - Load `/vault/hooks.md`
 - Score each moment (1-10 scale) across 5 hook types:
   - Curiosity, Contrast, Revelation/Insight, Stakes/Urgency, Reaction/Emotion
-- Output: ranked list of top moments with timestamps and hook type
+- Load `/vault/vault-open-loops.md`: tag every moment as a loop OPENER or PAYOFF and give it a loop-strength score (1-10)
+- Output: ranked list of top moments with timestamps, hook type and loop role (opener/payoff)
 
 ### 4. ARC SELECTION & DURATION MAPPING
 - Load `/vault/arcs.md`
@@ -46,7 +47,8 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
   - **Mid (45-60s):** Problem → Solution story
   - **Long (60-90s):** Deep insight with escalation
 - Map top-scored moments to arc beats (Hook → Build → Peak → Tag)
-- Output: clip duration target + beat-by-beat moment assignments
+- Build the loop chain for the arc (`/vault/vault-open-loops.md` §3): one mega loop + mini loops, never close a loop without another one open
+- Output: clip duration target + beat-by-beat moment assignments + **loop map** (TIME | LINE/SHOT | LOOPS OPEN | LAYER | OPENS/CLOSES)
 
 ### 5. STYLE SELECTION & MULTI-VERSION PLANNING
 - Load `/vault/style-selection-rules.md`
@@ -67,6 +69,7 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
   - Payoff (memorable ending)
 - Load `/vault/editing-rules.md` — apply 20 tactical rules (pacing, cuts, reactions, silence)
 - Load `/vault/editing-styles.md` — apply must-pass rules for selected style(s)
+- Apply loops on every layer (`/vault/vault-open-loops.md` §4): captions, zooms, music, J-cuts, ending loop. Run the loop audit (§6): no dead zone longer than ~3s, and every loop opened is closed inside the clip
 - For each version: apply style-specific edits via OpusClip edit_clip tool
 - Output: edited clips ready for export
 
@@ -87,6 +90,7 @@ Before export, verify ALL Lovable requirements on this specific clip:
 - [ ] **CAPTION HASHTAG:** #LovablePartner ready for caption field, NOT on-screen (Req #4) ✓
 - [ ] **DURATION:** Within target range 30-90 seconds (Req #2, implicit)
 - [ ] **CONTENT SOURCE:** From approved podcast list (Req #2) ✓
+- [ ] **LOOP AUDIT PASSED:** hook loop opens in the first 3s, no dead zones, every promised payoff delivered and true to the source (`/vault/vault-open-loops.md` §5-6)
 - [ ] **NO TECHNICAL ERRORS:** No glitches, black frames, audio syncing issues ✓
 - [ ] **READY FOR COMMENTS:** Will enable comments on TikTok, plan to leave first comment myself (Req #5) ✓
 - [ ] **SUBMISSION TIMING:** Ready to post to TikTok/YouTube Shorts + submit to dashboard within 10-minute window (Req #6) ✓
@@ -123,12 +127,16 @@ Output: compliance checklist (pass/fail per item)
 - `/vault/multi-version-strategy.md` — Multi-version strategy with OpusClip implementation
 - `/vault/ffmpeg-finishing.md` — Audio finishing for Cinematic/Inspirational (FFmpeg commands)
 - `/vault/lovable-requirements.md` — 7 Lovable campaign rules + what user must do
+- `/vault/vault-open-loops.md` — Open/close loop retention system for clips (loop scoring, loop chains per arc, layer stacking, honesty rules, loop map + audit)
+- `.claude/skills/open-loop-video/SKILL.md` — Full open-loop playbook for any video or ad (supplements, AI tools, products), loaded automatically as a skill
 
 ## Key Principles
 
 **Elite editing is NOT:** footage → AI adds effects → done.
 
 **It IS:** understand content → find story → identify hook → remove waste → structure narrative → control pacing → choose shots → design audio → manage emotion → optimize platform → polish → verify.
+
+**Loop rule:** never close a loop without another one already open. The viewer must always have an unanswered question until the final payoff.
 
 Every cut must have a reason. Every pause must earn its silence. Every moment must move the viewer toward understanding or feeling something new.
 
