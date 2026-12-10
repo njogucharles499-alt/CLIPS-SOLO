@@ -1,0 +1,57 @@
+{
+  "_how_to_use": "Copy to projects/<YYYY-MM-DD>-<slug>/<slug>.loopmap.json and fill in. Keys starting with _ are ignored. All times are seconds in the FINAL edit. Validate with: python3 loop-system/tools/loop_validator.py <file> (it also runs automatically when Claude Code saves the file). Field reference: loop-system/03-loop-library.md section 7.",
+  "meta": {
+    "title": "What this video is, in one line",
+    "mode": "clip",
+    "_mode_options": "clip (cut from someone else's long video) | content (your own organic video) | ad (paid or sponsored, sells something)",
+    "profile": "short",
+    "_profile_options": "short (TikTok/Reels/Shorts/clips) | meta_ad | youtube_instream | youtube_long  (see: loop_validator.py --profiles)",
+    "platform": "tiktok",
+    "duration": 45,
+    "audience": "Who is watching and what they care about",
+    "desire": "The result the viewer wants (ads) / the payoff they get (content)",
+    "_ads_only": "Fill in the three fields below for mode=ad",
+    "awareness": "problem_aware",
+    "_awareness_options": "unaware | problem_aware | solution_aware | product_aware | most_aware",
+    "brand_first_at": 0.5,
+    "product_reveal_at": 12,
+    "copy": {
+      "caption": "Post caption / ad primary text (checked for risky wording)",
+      "headline": "Ad headline or title, if any"
+    }
+  },
+  "beats": [
+    {"t": 0, "end": 3, "say": "Exact spoken line", "show": "What is on screen", "text": "On-screen text", "audio": "Music / SFX", "source": "Clips only: SRC hh:mm:ss-hh:mm:ss in the original"}
+  ],
+  "loops": [
+    {
+      "id": "L1",
+      "rank": "mega",
+      "_rank_options": "mega (frames the whole video, exactly one) | major | mini",
+      "engine": "curiosity",
+      "_engine_options": "curiosity (viewer knows something is missing) | suspense (viewer knows the stakes, outcome pending) | desire (viewer wants the result - ads)",
+      "type": "contradiction",
+      "_type_options": "see 03-loop-library.md: contradiction, withheld_noun, mystery, flash_forward, stakes, countdown, promise, visual_tease, character, question_caption, progress, problem, wrong_cause, mechanism, demo, proof, objection, price, offer, identity, desire, rewatch, series",
+      "layer": "words",
+      "_layer_options": "words | visual | audio | edit | text | packaging | series",
+      "question": "The viewer's question, in their own words",
+      "open": 0,
+      "close": 40,
+      "_close": "null = still open at the end (allowed only for desire in ads, and rewatch/series loops)",
+      "close_type": "answer",
+      "_close_type_options": "answer | twist (answer that opens a new loop) | partial | callback (pays off something planted earlier) | product (ads: the product is the answer) | reveal (visual/audio resolution)",
+      "promise": 4,
+      "payoff": 4,
+      "stakes": 3,
+      "_scores": "1-5. payoff must be >= promise. stakes should rise across the video.",
+      "source": "Clips: SRC timestamp of the moment in the original (required for spoken loops)",
+      "claim": null,
+      "_claim": "If the payoff states a fact, result, number, health or money benefit: {\"text\": \"the claim\", \"evidence\": \"where the proof is\"}"
+    }
+  ],
+  "ending": {
+    "type": "close_all",
+    "_type_options": "close_all | desire_open (ads) | rewatch (last line flows into the first) | series (opens the next video)",
+    "note": ""
+  }
+}

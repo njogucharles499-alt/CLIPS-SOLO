@@ -6,8 +6,9 @@ An **open loop** is that question. A **closed loop** is its answer.
 **Master rule: never close a loop unless a new (or bigger) loop is already open.**
 Any 3-second window of the clip with zero open loops is a drop-off point.
 
-The full playbook (theory, ad structures, examples for any product) lives in
-`.claude/skills/open-loop-video/SKILL.md`. This vault file is the clipping version:
+This vault file is the clipping quick reference of the **Loop System** (`loop-system/README.md`), which holds the
+research, the 13 laws, the loop library, the 7-stage pipeline, the ads playbook, the validator and the agents.
+This file is the clipping version:
 how to apply loops when cutting a 30–90s clip from a long podcast or documentary.
 
 ---
@@ -34,10 +35,11 @@ When scanning the transcript, tag these moments as **loop openers**:
 Tag these as **loop closers / payoffs**:
 - The explanation, the reveal, the punchline, the number explained, the end of the story.
 
-Score each moment's loop strength (1–10) next to the hook score:
-- **Specificity**: is one clear detail held back?
-- **Self-relevance**: does the viewer care about it for their own life or work?
-- **Payoff strength**: is the answer at least as good as the question?
+Score each moment with the **Loop Strength Score** (`loop-system/03-loop-library.md` §8), next to the hook score:
+- **R, Relevance**: does the viewer care about it for their own life or work?
+- **S, Specificity**: is one clear detail held back?
+- **C, Credibility**: will they believe the payoff, and is it true?
+- **LS = (R + S + C) / 1.5** (0-10), or **0 if the payoff isn't in the episode**. 8+ mega, 6-7.9 major, 4-5.9 mini.
 
 A moment with a strong opener but no payoff in the source can't be the main loop. Don't use it as a hook.
 
@@ -95,7 +97,10 @@ These clips show real people (e.g., Anton). Loops must be built **from what they
 ---
 
 ## 6. Loop map (required output for every clip)
-Produce this table in the edit plan (Step 5/6) for each version:
+Write the loop map for each version as `projects/<YYYY-MM-DD>-<slug>/<slug>.loopmap.json`
+(template: `loop-system/templates/loopmap.template.json`, example: `loop-system/examples/clip-podcast.loopmap.json`)
+and validate it with `python3 loop-system/tools/loop_validator.py <file>`. **0 errors is required.**
+It also runs automatically when the file is saved. Put the human-readable view in `script.md`:
 ```
 TIME | LINE / SHOT | LOOPS OPEN AFTER THIS BEAT | LAYER | OPENS / CLOSES
 ```

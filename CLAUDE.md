@@ -4,6 +4,15 @@ You are editing elite short-form video clips for the Lovable Content Rewards cam
 
 Your job is to help create high-quality 30-90 second clips of Lovable founder/CEO Anton that hook viewers, build tension, deliver insight, and meet strict compliance requirements — with the ability to generate multiple styled versions from one source.
 
+## Loop System (applies to EVERY video, clip and ad in this repo)
+
+All video work runs through the Loop System in `loop-system/` (start with `loop-system/README.md`, or invoke the `open-loop-video` skill):
+- **Pipeline:** BRIEF → MINE → ARCHITECT → LAYER → AUDIT → user approval → SHIP & TEST → LEARN (`loop-system/04-pipeline.md`). The 9 clip steps below map onto these stages.
+- **Loop map:** every clip, ad or video gets `projects/<YYYY-MM-DD>-<slug>/<slug>.loopmap.json` (template: `loop-system/templates/loopmap.template.json`). Validate with `python3 loop-system/tools/loop_validator.py <file>`. It also runs automatically when a loop map is saved. **0 errors is required before user review (Step 8).**
+- **Roles (subagents in `.claude/agents/`):** `loop-strategist`, `loop-architect`, `loop-editor`, `loop-auditor`, `retention-analyst`. Any other AI agent follows `loop-system/AGENT-PROTOCOL.md`.
+- **Laws:** `loop-system/02-laws.md`. **Ads** (supplements, AI tools, any product) also follow the compliance gate in `loop-system/05-ads-playbook.md` section 6.
+- **After posting:** post-mortem + one row in `loop-system/learnings.md` (Step 10 below).
+
 ## Pre-Flight Checklist (One-Time Channel Setup)
 
 Before starting ANY clip, verify these channel-level requirements. Do these once per campaign, then they're locked:
@@ -37,8 +46,8 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
 - Load `vault/vault-hooks.md`
 - Score each moment (1-10 scale) across 5 hook types:
   - Curiosity, Contrast, Revelation/Insight, Stakes/Urgency, Reaction/Emotion
-- Load `vault/vault-open-loops.md`: tag every moment as a loop OPENER or PAYOFF and give it a loop-strength score (1-10)
-- Output: ranked list of top moments with timestamps, hook type and loop role (opener/payoff)
+- Load `vault/vault-open-loops.md`: tag every moment as a loop OPENER or PAYOFF and score it with the Loop Strength Score (`loop-system/03-loop-library.md` §8)
+- Output: `projects/<YYYY-MM-DD>-<slug>/candidates.md`, a ranked list of top moments with timestamps, hook type, loop role (opener/payoff) and LS score
 
 ### 4. ARC SELECTION & DURATION MAPPING
 - Load `vault/vault-arcs.md`
@@ -48,7 +57,7 @@ If ALL above are ✓, proceed to clip workflow. If any fail: contact Lovable bef
   - **Long (60-90s):** Deep insight with escalation
 - Map top-scored moments to arc beats (Hook → Build → Peak → Tag)
 - Build the loop chain for the arc (`vault/vault-open-loops.md` §3): one mega loop + mini loops, never close a loop without another one open
-- Output: clip duration target + beat-by-beat moment assignments + **loop map** (TIME | LINE/SHOT | LOOPS OPEN | LAYER | OPENS/CLOSES)
+- Output: clip duration target + beat-by-beat moment assignments (`script.md`) + **loop map** `projects/<folder>/<slug>.loopmap.json`, validated with 0 errors (`python3 loop-system/tools/loop_validator.py <file>`)
 
 ### 5. STYLE SELECTION & MULTI-VERSION PLANNING
 - Load `vault/vault-style-selection-rules.md`
@@ -90,7 +99,7 @@ Before export, verify ALL Lovable requirements on this specific clip:
 - [ ] **CAPTION HASHTAG:** #LovablePartner ready for caption field, NOT on-screen (Req #4) ✓
 - [ ] **DURATION:** Within target range 30-90 seconds (Req #2, implicit)
 - [ ] **CONTENT SOURCE:** From approved podcast list (Req #2) ✓
-- [ ] **LOOP AUDIT PASSED:** hook loop opens in the first 3s, no dead zones, every promised payoff delivered and true to the source (`vault/vault-open-loops.md` §5-6)
+- [ ] **LOOP AUDIT PASSED:** `loop_validator.py` reports 0 errors on every version's loop map, and the `loop-auditor` checks pass: stranger test, first frame, every payoff delivered and true to the source (`loop-system/04-pipeline.md` Stage 5, saved as `audit.md`)
 - [ ] **NO TECHNICAL ERRORS:** No glitches, black frames, audio syncing issues ✓
 - [ ] **READY FOR COMMENTS:** Will enable comments on TikTok, plan to leave first comment myself (Req #5) ✓
 - [ ] **SUBMISSION TIMING:** Ready to post to TikTok/YouTube Shorts + submit to dashboard within 10-minute window (Req #6) ✓
@@ -116,6 +125,11 @@ Output: compliance checklist (pass/fail per item)
   - Leave at least 1 comment on TikTok post
   - Monitor for approval (48 hours auto-review, manual review may take weeks)
 
+### 10. LEARN (48-72 hours after posting)
+- Share the clip's numbers (views, average watch %, retention curve, comments) with Claude
+- `retention-analyst` maps drops and spikes onto the loop map, writes `projects/<folder>/postmortem.md` and adds one row to `loop-system/learnings.md`
+- Read `loop-system/learnings.md` before Step 3 of every new clip
+
 ## Key Files You'll Load
 
 - `vault/vault-hooks.md` — 5 hook types (Curiosity, Contrast, Revelation, Stakes, Reaction)
@@ -127,6 +141,7 @@ Output: compliance checklist (pass/fail per item)
 - `vault/vault-multi-version-strategy.md` — Multi-version strategy with OpusClip implementation
 - `vault/vault-ffmpeg-finishing.md` — Audio finishing for Cinematic/Inspirational (FFmpeg commands)
 - `vault/vault-lovable-requirements.md` — 7 Lovable campaign rules + what user must do
+- `loop-system/README.md` — The Loop System: research, laws, loop library, pipeline, ads + content playbooks, measurement, validator, agent protocol
 - `vault/vault-open-loops.md` — Open/close loop retention system for clips (loop scoring, loop chains per arc, layer stacking, honesty rules, loop map + audit)
 - `.claude/skills/open-loop-video/SKILL.md` — Full open-loop playbook for any video or ad (supplements, AI tools, products), loaded automatically as a skill
 

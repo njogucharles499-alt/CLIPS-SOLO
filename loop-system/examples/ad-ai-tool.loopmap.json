@@ -1,0 +1,58 @@
+{
+  "_note": "EXAMPLE AD for a FICTIONAL AI tool (LoopClip). The numbers (20 clips, ~4 minutes, 1.2M views) are placeholders: a real ad must use real, provable numbers from a real run and a real post. No promise that the viewer will get the same views.",
+  "meta": {
+    "title": "LoopClip - podcast to clips (solution-aware, TikTok)",
+    "mode": "ad",
+    "profile": "short",
+    "platform": "tiktok",
+    "duration": 37,
+    "audience": "Podcasters and clippers who already use or have tried AI clipping tools",
+    "desire": "Get clips that start on a hook without editing them by hand",
+    "awareness": "solution_aware",
+    "brand_first_at": 0.5,
+    "product_reveal_at": 12,
+    "copy": {
+      "caption": "20 clips from one podcast in about 4 minutes. First 3 videos free."
+    }
+  },
+  "beats": [
+    {"t": 0, "end": 5, "say": "I turned this 2-hour podcast into 20 clips in about 4 minutes. One of them hit 1.2 million views.", "show": "Screen: 2-hour timeline fast-forwards into a grid of 20 clips; LoopClip logo top-left", "text": "One of these got 1.2M views"},
+    {"t": 5, "end": 12, "say": "The first AI clipper I tried cut every clip mid-sentence. Most tools cut on silence. This one reads the transcript for a question, then its answer.", "show": "Bad clip cutting mid-word, then the LoopClip transcript view with a question highlighted"},
+    {"t": 12, "end": 16, "say": "But does it work on a real, messy podcast? Watch.", "show": "Creator pastes a YouTube link"},
+    {"t": 16, "end": 24, "say": "I paste the link...", "show": "Progress bar runs; J-cut to the results grid before it finishes", "audio": "Riser builds, drops when the grid appears"},
+    {"t": 24, "end": 29, "say": "Every clip starts on a question. And the one that hit 1.2 million? This one.", "show": "Grid, then 2 seconds of the winning clip with its real view count", "text": "20 clips -> 1 winner"},
+    {"t": 29, "end": 33, "say": "Do the captions look AI-made? Look closer.", "show": "Zoom on the animated captions"},
+    {"t": 33, "end": 37, "say": "Your first three videos are free. Go see what's hiding in your old uploads.", "show": "App screen with the free-trial button", "text": "LoopClip - first 3 videos free"}
+  ],
+  "loops": [
+    {"id": "B1", "rank": "mega", "engine": "curiosity", "type": "withheld_noun", "layer": "words",
+     "question": "Which of the 20 clips got 1.2M views - and how did the tool pick it?",
+     "open": 0, "close": 29, "close_type": "callback", "promise": 4, "payoff": 4, "stakes": 4,
+     "claim": {"text": "20 clips from a 2-hour podcast in about 4 minutes; one clip reached 1.2M views",
+               "evidence": "Live link to the post + unedited screen recording of the run - REQUIRED (replace with your real numbers)"}},
+    {"id": "B2", "rank": "major", "engine": "curiosity", "type": "wrong_cause", "layer": "words",
+     "question": "What does this one do differently from the clipper that cut mid-sentence?",
+     "open": 5, "close": 12, "close_type": "product", "promise": 3, "payoff": 4, "stakes": 3,
+     "claim": {"text": "Chooses cut points from the transcript's question-then-answer structure",
+               "evidence": "LoopClip feature documentation - must describe the real behaviour"}},
+    {"id": "B3", "rank": "major", "engine": "suspense", "type": "stakes", "layer": "words",
+     "question": "Will it actually work on a real, messy podcast?",
+     "open": 12, "close": 24, "close_type": "answer", "promise": 4, "payoff": 4, "stakes": 4},
+    {"id": "B4", "rank": "mini", "engine": "suspense", "type": "demo", "layer": "visual",
+     "question": "What comes out when the link is pasted?",
+     "open": 16, "close": 24, "close_type": "reveal", "promise": 3, "payoff": 4, "stakes": 3},
+    {"id": "B5", "rank": "mini", "engine": "suspense", "type": "visual_tease", "layer": "audio",
+     "question": "A riser builds while the progress bar runs",
+     "open": 18, "close": 23, "close_type": "reveal", "promise": 2, "payoff": 3, "stakes": 2},
+    {"id": "B6", "rank": "mini", "engine": "curiosity", "type": "countdown", "layer": "text",
+     "question": "'20 clips -> 1 winner': which one is it?",
+     "open": 24, "close": 29, "close_type": "callback", "promise": 3, "payoff": 3, "stakes": 3},
+    {"id": "B7", "rank": "mini", "engine": "curiosity", "type": "objection", "layer": "words",
+     "question": "Do the captions look AI-made?",
+     "open": 28.5, "close": 33, "close_type": "answer", "promise": 3, "payoff": 3, "stakes": 4},
+    {"id": "B8", "rank": "major", "engine": "desire", "type": "desire", "layer": "words",
+     "question": "What's hiding in my own old uploads?",
+     "open": 32.5, "close": null, "promise": 4, "stakes": 5}
+  ],
+  "ending": {"type": "desire_open", "note": "The ad answers everything it asked; the only open question is about the viewer's own videos."}
+}

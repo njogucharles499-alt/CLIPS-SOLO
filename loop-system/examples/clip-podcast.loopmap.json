@@ -1,0 +1,55 @@
+{
+  "_note": "ILLUSTRATIVE EXAMPLE. Bracketed lines describe the KIND of moment to find in a podcast. They are not real quotes. In a real clip, use the speaker's actual words and real source timestamps (SRC = time in the original episode).",
+  "meta": {
+    "title": "Example clip: why most AI-built apps never launch",
+    "mode": "clip",
+    "profile": "short",
+    "platform": "tiktok",
+    "duration": 50,
+    "audience": "Founders and builders curious about AI app builders",
+    "desire": "Know the one thing that actually stops AI-built apps from launching",
+    "copy": {
+      "caption": "Built in a weekend, stuck for months. The bottleneck isn't the code. #LovablePartner"
+    }
+  },
+  "beats": [
+    {"t": 0, "end": 4, "say": "[HOST] If AI can build an app in minutes, why do most of those apps never launch?", "show": "Two-shot, cut to the guest reacting", "text": "Why do most AI-built apps never launch?", "source": "SRC 14:02-14:06"},
+    {"t": 4, "end": 10, "say": "[GUEST] Opens with: it's not the code. (Holds back what it is.)", "show": "Guest close-up", "text": "\"It's not the code.\"", "source": "SRC 14:07-14:12"},
+    {"t": 10, "end": 18, "say": "[GUEST] Story of a founder who built an app in a weekend, then stalled for months.", "show": "Guest + B-roll of app screens", "text": "Built in a weekend. Stuck for months.", "source": "SRC 14:20-14:31"},
+    {"t": 18, "end": 21, "say": "[GUEST] Natural pause before naming the real bottleneck.", "show": "Slow push-in on the guest", "audio": "Music drops out", "source": "SRC 14:32-14:35"},
+    {"t": 21, "end": 29, "say": "[GUEST] Names the real bottleneck and says there is a fix.", "show": "Snap zoom on the key line", "text": "The real bottleneck:", "source": "SRC 14:36-14:50"},
+    {"t": 29, "end": 38, "say": "[GUEST] The fix comes down to two changes; explains both.", "show": "On-screen counter 1/2 -> 2/2", "text": "1/2 ... 2/2", "source": "SRC 15:21-15:40"},
+    {"t": 38, "end": 45, "say": "[GUEST] What happened on the founder's launch day - answers the opening question.", "show": "Guest smiling, B-roll", "audio": "Music thins, the beat lands on the answer", "source": "SRC 16:05-16:20"},
+    {"t": 45, "end": 50, "say": "[GUEST] Closing line that leads straight back into the opening question.", "show": "Cut on the last word", "source": "SRC 16:30-16:34"}
+  ],
+  "loops": [
+    {"id": "L1", "rank": "mega", "engine": "curiosity", "type": "mystery", "layer": "words",
+     "question": "If AI builds apps in minutes, why do most of them never launch?",
+     "open": 0, "close": 43, "close_type": "answer", "promise": 4, "payoff": 4, "stakes": 4, "source": "SRC 14:02-14:06"},
+    {"id": "L2", "rank": "major", "engine": "curiosity", "type": "withheld_noun", "layer": "words",
+     "question": "He says it's not the code - so what is it?",
+     "open": 4, "close": 21, "close_type": "answer", "promise": 4, "payoff": 4, "stakes": 3, "source": "SRC 14:07-14:12"},
+    {"id": "L3", "rank": "major", "engine": "suspense", "type": "stakes", "layer": "words",
+     "question": "Does the weekend founder in his story give up?",
+     "open": 10, "close": 46, "close_type": "twist", "promise": 4, "payoff": 5, "stakes": 4, "source": "SRC 14:20-14:31"},
+    {"id": "L4", "rank": "mini", "engine": "suspense", "type": "visual_tease", "layer": "visual",
+     "question": "Slow push-in: what is he about to say?",
+     "open": 18, "close": 21, "close_type": "reveal", "promise": 2, "payoff": 3, "stakes": 2},
+    {"id": "L5", "rank": "major", "engine": "curiosity", "type": "mechanism", "layer": "words",
+     "question": "So how do you fix it?",
+     "open": 21, "close": 38, "close_type": "answer", "promise": 4, "payoff": 4, "stakes": 4, "source": "SRC 14:44-15:40"},
+    {"id": "L6", "rank": "mini", "engine": "curiosity", "type": "countdown", "layer": "words",
+     "question": "He said two changes - what's the second one?",
+     "open": 29, "close": 37, "close_type": "answer", "promise": 3, "payoff": 3, "stakes": 3, "source": "SRC 15:21-15:38"},
+    {"id": "L7", "rank": "mini", "engine": "suspense", "type": "stakes", "layer": "words",
+     "question": "What happened on launch day?",
+     "open": 37, "close": 42, "close_type": "answer", "promise": 4, "payoff": 4, "stakes": 5, "source": "SRC 16:05-16:12"},
+    {"id": "L8", "rank": "mini", "engine": "suspense", "type": "visual_tease", "layer": "audio",
+     "question": "Music thins out - the answer is coming",
+     "open": 40, "close": 43, "close_type": "reveal", "promise": 2, "payoff": 3, "stakes": 2},
+    {"id": "L9", "rank": "mini", "engine": "curiosity", "type": "rewatch", "layer": "words",
+     "question": "His last line points back to the first question (rewatch)",
+     "open": 45, "close": null, "promise": 3, "stakes": 2, "source": "SRC 16:30-16:34"}
+  ],
+  "ending": {"type": "rewatch", "note": "Last line flows into the host's opening question, so the replay feels seamless."}
+}
